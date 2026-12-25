@@ -1,0 +1,10 @@
+.vscode
+env/airflow.env
+ssh-key
+
+# Local/private project data
+env/
+src/
+notebooks/
+infra/polaris/keys/*.key
+infra/trino/config/catalog/iceberg.properties
